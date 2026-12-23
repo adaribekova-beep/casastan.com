@@ -1,0 +1,13 @@
+/about /#about 301
+/assiya-daribekova /#about 301
+/team /#about 301
+/listings-portfolio /#marbella 301
+/portfolio-collections/* /#marbella 301
+/asset-valuation /#contact 301
+/el-paraiso-property-valuation /#contact 301
+/guadalmina-baja-property-valuation /#contact 301
+/luxurypropertymarket /#insights 301
+/luxurypropertymarket/* /#insights 301
+/post/reasons-to-choose-marbella-luxury-real-estate-lifestyle /insights/reasons-to-choose-marbella.html 301
+/post/marbella-prime-market-advisory-led-real-estate /insights/advisory-led-real-estate.html 301
+/post/* /#insights 301
