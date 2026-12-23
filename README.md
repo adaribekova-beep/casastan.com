@@ -31,7 +31,9 @@ When Netlify is linked to this repository, each change saved to the `main` branc
 
 The site is plain HTML, CSS and JavaScript. Nothing needs to be installed or built. To preview it, open `site/index.html` in a browser.
 
-## Add a home
+## Add a home (not in use now)
+
+The website is currently a landing page without listings. If that changes, follow these steps.
 
 1. Put the photos in `site/images/marbella/` or `site/images/verdura/`. Use simple names such as `villa-olivia-1.webp`, about 1,600 pixels wide.
 2. In `site/listings.js`, add a block between the `[` and `]` of `MARBELLA` or `VERDURA`:
@@ -59,6 +61,7 @@ Please follow these, whether you are a person or an AI assistant.
 
 - **Style:** keep the Casastan look. Royal blue `#0504aa` on white, Cormorant Garamond headings, Montserrat text, thin outlined buttons and the yurt logo.
 - **Focus:** Sicily comes first, Marbella second.
+- **Landing page:** the site presents Casastan and collects inquiries. It does not list individual homes. Add listings only if Assiya asks for them.
 - **Marbella homes:** list only homes that Assiya supplies for this website. Do not bring back listings from the old Wix website.
 - **Personal details:** do not add any about Assiya beyond what the site already says.
 - **Contact:** visitors use the inquiry form. Do not publish an email address or phone number unless Assiya provides one for that purpose.
