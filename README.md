@@ -66,6 +66,7 @@ Please follow these, whether you are a person or an AI assistant.
 - **Personal details:** do not add any about Assiya beyond what the site already says.
 - **Contact:** visitors use the inquiry form. Do not publish an email address or phone number unless Assiya provides one for that purpose.
 - **Photos:** use only photos that Assiya owns or has permission to use.
+- **Verdura:** write "private villas at Verdura Resort, Sicily". Do not name the hotel group or its brands unless Assiya confirms written approval.
 - **Facts:** do not invent prices, sizes, availability or testimonials.
 - **Main address:** `https://casastan.com`, without "www".
 - **New pages:** give each one a title and description, and add it to `site/sitemap.xml`.
